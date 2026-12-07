@@ -58,7 +58,7 @@
 &kp TAB     &kp Q     &kp W         &kp E      &kp R      &kp T        &kp DOWN_ARROW   &kp Y          &kp U      &kp I          &kp O             &kp P              &kp MINUS
 &kp CAPS    &kp A     &kp S         &kp D      &kp F      &kp G        &kp LEFT_ARROW   &kp H          &kp J      &kp K          &kp L             &kp SEMI           &kp APOS
 &kp LSHFT   &kp Z     &kp X         &kp C      &kp V      &kp B        &kp RIGHT_ARROW  &kp N          &kp M      &kp COMMA      &kp DOT           &kp FSLH           &kp DELETE
-&kp C_MUTE  &kp LALT  &kp LEFT_GUI  &kp GRAVE  &kp SPACE  &kp LCTRL    &kp ENTER        &kp BACKSLASH  &kp ENTER  &kp BACKSPACE  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
+&kp C_MUTE  &kp LALT  &kp LEFT_GUI  &kp GRAVE  &kp SPACE  &kp LCTRL    &kp PRINTSCREEN  &kp BACKSLASH  &kp ENTER  &kp BACKSPACE  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
             >;
 
             sensor-bindings = <&inc_dec_kp C_BRIGHTNESS_INC C_BRIGHTNESS_DEC>;
